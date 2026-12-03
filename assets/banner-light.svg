@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2866f6"/>
+      <stop offset="0.5" stop-color="#6957d8"/>
+      <stop offset="1" stop-color="#6ebcf0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.5 0;0.5 0;-0.5 0" dur="10s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+    <clipPath id="card"><rect width="1200" height="260" rx="20"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="260" fill="#f3efe6"/>
+    <g filter="url(#blur)" opacity="0.55">
+      <circle cx="950" cy="80" r="110" fill="#afa3ff">
+        <animate attributeName="cx" values="950;1050;950" dur="14s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="80;150;80" dur="11s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1080" cy="200" r="90" fill="#6ebcf0">
+        <animate attributeName="cx" values="1080;960;1080" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="820" cy="220" r="70" fill="#dfff55">
+        <animate attributeName="cy" values="220;160;220" dur="9s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <text x="64" y="118" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" fill="#111418" letter-spacing="-1.5">Dom Giordano</text>
+    <rect x="66" y="140" width="360" height="5" rx="2.5" fill="url(#sweep)"/>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#616463">
+      <text x="64" y="192" opacity="0">
+        <tspan fill="#5943c0">$</tspan> building platforms at lumistlabs.ai
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.3;0.333" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="64" y="192" opacity="0">
+        <tspan fill="#5943c0">$</tspan> cloud infra · data pipelines · AI services
+        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.333;0.383;0.633;0.666;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <text x="64" y="192" opacity="0">
+        <tspan fill="#5943c0">$</tspan> agents with Claude + MCP
+        <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.666;0.716;0.966;1" dur="12s" repeatCount="indefinite"/>
+      </text>
+      <rect x="64" y="208" width="12" height="3" fill="#2866f6">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>
