@@ -67,8 +67,8 @@ Before Lumist: cloud adoption and platform modernization at Duke Energy, fintech
 
 <a href="https://www.linkedin.com/in/dominick-giordano/details/certifications/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/certs-lumist-dark.svg">
-  <img alt="Certified: HashiCorp Terraform Associate (003), AWS Certified Cloud Practitioner" src="assets/certs-lumist-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/certs-lumist-dark-v2.svg">
+  <img alt="Certified: HashiCorp Terraform Associate (003), AWS Certified Cloud Practitioner" src="assets/certs-lumist-light-v2.svg" width="100%">
 </picture>
 </a>
 

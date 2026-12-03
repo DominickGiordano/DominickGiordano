@@ -10,8 +10,8 @@ CARD_W, CARD_H, GAP = 440, 96, 40
 X0 = (W - 2 * CARD_W - GAP) / 2
 
 CERTS = [
-    ("terraform", "#844FBA", "Terraform Associate (003)", "HASHICORP · 2025"),
-    ("amazonwebservices", "#FF9900", "AWS Cloud Practitioner", "AMAZON WEB SERVICES · 2022"),
+    ("terraform", "#844FBA", "Terraform Associate (003)", "HASHICORP"),
+    ("amazonwebservices", "#FF9900", "AWS Cloud Practitioner", "AMAZON WEB SERVICES"),
 ]
 
 
@@ -47,4 +47,4 @@ def render(t):
 
 
 for name, t in THEMES.items():
-    (ROOT / "assets" / f"certs-lumist-{name}.svg").write_text(render(t))
+    (ROOT / "assets" / f"certs-lumist-{name}-v2.svg").write_text(render(t))
