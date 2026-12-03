@@ -20,6 +20,16 @@ Before Lumist I led cloud-adoption and platform-modernization work at Duke Energ
     </td>
     <td><b>Me</b><br><sub>personal site + GitHub</sub></td>
   </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/Lumist-Labs"><img src="https://github.com/Lumist-Labs.png?size=64" width="32" alt="Lumist Labs GitHub org"></a>
+    </td>
+    <td><b>Lumist Labs</b><br><sub>GitHub org</sub></td>
+    <td>
+      <a href="https://github.com/aretecp"><img src="https://github.com/aretecp.png?size=64" width="32" alt="Areté Intelligence GitHub org"></a>
+    </td>
+    <td><b>Areté Intelligence</b><br><sub>GitHub org</sub></td>
+  </tr>
 </table>
 
 ### How Lumist works
