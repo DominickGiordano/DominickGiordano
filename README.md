@@ -15,9 +15,10 @@ Before Lumist I led cloud-adoption and platform-modernization work at Duke Energ
     </td>
     <td><b>Lumist Labs</b><br><sub>company pages</sub></td>
     <td>
+      <a href="https://dominickgiordano.com"><img src="assets/icons/web.svg" width="32" alt="dominickgiordano.com"></a>
       <a href="https://github.com/domgiordano"><img src="assets/icons/github.svg" width="32" alt="domgiordano on GitHub"></a>
     </td>
-    <td><b>@domgiordano</b><br><sub>my personal GitHub</sub></td>
+    <td><b>Me</b><br><sub>personal site + GitHub</sub></td>
   </tr>
 </table>
 
