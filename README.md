@@ -5,7 +5,21 @@
 
 Senior Software Engineer at [Lumist Labs](https://lumistlabs.ai). I build the cloud platforms, data infrastructure, AI services and workflow automation our clients run on.
 
-Before Lumist I led cloud-adoption and platform-modernization work at Duke Energy and built fintech backends at Payzer. BS Computer Science, UNC Chapel Hill. Personal projects live at [@domgiordano](https://github.com/domgiordano).
+Before Lumist I led cloud-adoption and platform-modernization work at Duke Energy and built fintech backends at Payzer. BS Computer Science, UNC Chapel Hill.
+
+<table>
+  <tr>
+    <td>
+      <a href="https://www.linkedin.com/company/lumistlabs"><img src="assets/icons/linkedin.svg" width="32" alt="Lumist Labs on LinkedIn"></a>
+      <a href="https://x.com/LumistLabs"><img src="assets/icons/x.svg" width="32" alt="Lumist Labs on X"></a>
+    </td>
+    <td><b>Lumist Labs</b><br><sub>company pages</sub></td>
+    <td>
+      <a href="https://github.com/domgiordano"><img src="assets/icons/github.svg" width="32" alt="domgiordano on GitHub"></a>
+    </td>
+    <td><b>@domgiordano</b><br><sub>my personal GitHub</sub></td>
+  </tr>
+</table>
 
 ### How Lumist works
 
@@ -24,7 +38,7 @@ flowchart LR
 
 **Lumist Labs**
 
-[lumistlabs.ai](https://lumistlabs.ai) · [Developers](https://lumistlabs.ai/developers/) · [Blog](https://lumistlabs.ai/blog/) · [LinkedIn](https://www.linkedin.com/company/lumistlabs) · [X](https://x.com/LumistLabs)
+[lumistlabs.ai](https://lumistlabs.ai) · [Developers](https://lumistlabs.ai/developers/) · [Blog](https://lumistlabs.ai/blog/)
 
 **Areté Intelligence** is our white label for our main client and working partner, Areté Partners.
 
