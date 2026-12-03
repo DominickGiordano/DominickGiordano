@@ -51,7 +51,7 @@ Before Lumist: cloud adoption and platform modernization at Duke Energy, fintech
 <a href="https://command.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/command-dark.svg"><img src="assets/tiles/command-light.svg" width="49%" alt="Command Center"></picture></a>
 <br>
 
-<sub>Plus the platform under them: Terraform-managed cloud infrastructure, CI/CD and self-hosted runners, an LLM + MCP gateway, and Slack bots.</sub>
+Plus the platform under them: Terraform-managed cloud infrastructure, CI/CD and self-hosted runners, an LLM + MCP gateway, and Slack bots.
 
 <br><br>
 
