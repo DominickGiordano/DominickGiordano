@@ -16,9 +16,10 @@ Before Lumist I led cloud-adoption and platform-modernization work at Duke Energ
     <td><b>Lumist Labs</b><br><sub>company pages</sub></td>
     <td>
       <a href="https://dominickgiordano.com"><img src="assets/icons/web.svg" width="32" alt="dominickgiordano.com"></a>
+      <a href="https://www.linkedin.com/in/dominick-giordano/"><img src="assets/icons/linkedin.svg" width="32" alt="Dominick Giordano on LinkedIn"></a>
       <a href="https://github.com/domgiordano"><img src="assets/icons/github.svg" width="32" alt="domgiordano on GitHub"></a>
     </td>
-    <td><b>Me</b><br><sub>personal site + GitHub</sub></td>
+    <td><b>Me</b><br><sub>site, LinkedIn + personal GitHub</sub></td>
   </tr>
   <tr>
     <td>
@@ -64,9 +65,11 @@ flowchart LR
 | [Beacon](https://beacon.lumistlabs.ai) | One hub for bugs, feature requests and questions from every app. Claude auto-triages, tags and links duplicates; devs promote reports to GitHub issues. |
 | [Command Center](https://command.lumistlabs.ai) | Developer portal: fleet health and deploy status across every app. |
 
-Plus the platform under them: Terraform-managed infra, shared GitHub Actions and self-hosted runners, an LLM + MCP gateway, and Slack bots.
+Plus the platform under them: Terraform-managed cloud infrastructure, CI/CD and self-hosted runners, an LLM + MCP gateway, and Slack bots.
 
-**Working with:** TypeScript, Python, Elixir, Go, Terraform · Phoenix/Ash, FastAPI, Next.js, React · Claude, MCP, Anthropic API · Docker, Cloudflare, AWS
+**Working with:** TypeScript · Python · Elixir · Go · Java · SQL · Phoenix/Ash · FastAPI · Next.js · React · Claude, MCP + Anthropic API · AWS · Azure · Google Cloud · Cloudflare · Terraform · Docker
+
+**Certified:** [HashiCorp Terraform Associate (003)](https://www.linkedin.com/in/dominick-giordano/details/certifications/) · [AWS Certified Cloud Practitioner](https://www.linkedin.com/in/dominick-giordano/details/certifications/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DominickGiordano/DominickGiordano/output/snake-dark.svg">
