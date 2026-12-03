@@ -41,14 +41,14 @@ Before Lumist: cloud adoption and platform modernization at Duke Energy, fintech
 
 <h2>What we build</h2>
 
-<a href="https://os.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/lumios-dark.svg"><img src="assets/tiles/lumios-light.svg" width="49%" alt="LumiOS"></picture></a>
-<a href="https://bd.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/bd-pulse-dark.svg"><img src="assets/tiles/bd-pulse-light.svg" width="49%" alt="BD Pulse"></picture></a>
+<a href="https://os.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles2/lumios-dark.svg"><img src="assets/tiles2/lumios-light.svg" width="45%" alt="LumiOS"></picture></a>
+<a href="https://bd.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles2/bd-pulse-dark.svg"><img src="assets/tiles2/bd-pulse-light.svg" width="45%" alt="BD Pulse"></picture></a>
 <br>
-<a href="https://lumistlabs.ai/products/vector/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/vector-dark.svg"><img src="assets/tiles/vector-light.svg" width="49%" alt="Vector"></picture></a>
-<a href="https://lumistlabs.ai/products/lumilearn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/lumilearn-dark.svg"><img src="assets/tiles/lumilearn-light.svg" width="49%" alt="LumiLearn"></picture></a>
+<a href="https://lumistlabs.ai/products/vector/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles2/vector-dark.svg"><img src="assets/tiles2/vector-light.svg" width="45%" alt="Vector"></picture></a>
+<a href="https://lumistlabs.ai/products/lumilearn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles2/lumilearn-dark.svg"><img src="assets/tiles2/lumilearn-light.svg" width="45%" alt="LumiLearn"></picture></a>
 <br>
-<a href="https://beacon.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/beacon-dark.svg"><img src="assets/tiles/beacon-light.svg" width="49%" alt="Beacon"></picture></a>
-<a href="https://command.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/command-dark.svg"><img src="assets/tiles/command-light.svg" width="49%" alt="Command Center"></picture></a>
+<a href="https://beacon.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles2/beacon-dark.svg"><img src="assets/tiles2/beacon-light.svg" width="45%" alt="Beacon"></picture></a>
+<a href="https://command.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles2/command-dark.svg"><img src="assets/tiles2/command-light.svg" width="45%" alt="Command Center"></picture></a>
 <br>
 
 Plus the platform under them: Terraform-managed cloud infrastructure, CI/CD and self-hosted runners, an LLM + MCP gateway, and Slack bots.

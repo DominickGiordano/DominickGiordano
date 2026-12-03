@@ -10,7 +10,7 @@ from xml.sax.saxutils import escape
 from theme import MONO, SANS, THEMES
 
 ROOT = Path(__file__).resolve().parent.parent
-W, H = 960, 276
+W, H = 1040, 276
 SIZE, PITCH = 92, 128
 INK = None  # brand colour is black: draw it in the theme's ink so it shows on dark
 
@@ -40,7 +40,7 @@ def tile(i, name, slug, colour, t):
         f'<rect width="{SIZE}" height="{SIZE}" rx="16" fill="{t["tile"]}" stroke="{t["line"]}"/>'
         f'<rect width="{SIZE}" height="3" y="{SIZE - 3}" rx="1.5" fill="{colour}" opacity="0.8"/>'
         f"{glyph(slug, colour)}"
-        f'<text x="{SIZE / 2}" y="{SIZE - 12}" text-anchor="middle" font-family="{MONO}" font-size="11.5" letter-spacing="0.5" fill="{t["muted"]}">{escape(name)}</text>'
+        f'<text x="{SIZE / 2}" y="{SIZE - 12}" text-anchor="middle" font-family="{MONO}" font-size="12.5" letter-spacing="0.3" fill="{t["muted"]}">{escape(name)}</text>'
         f"</g>"
     )
 
