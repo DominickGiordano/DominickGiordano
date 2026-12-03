@@ -39,7 +39,7 @@ Before Lumist: cloud adoption and platform modernization at Duke Energy, fintech
   <img alt="How Lumist works: Discover with Vector, Empower with LumiLearn, Build with LumiOS" src="assets/phases-lumist-light-v2.svg" width="100%">
 </picture>
 
-<h2>What we build</h2>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/headers/build-dark.svg"><img alt="What we build" src="assets/headers/build-light.svg" width="90%"></picture>
 
 <a href="https://os.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles2/lumios-dark.svg"><img src="assets/tiles2/lumios-light.svg" width="45%" alt="LumiOS"></picture></a>
 <a href="https://bd.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles2/bd-pulse-dark.svg"><img src="assets/tiles2/bd-pulse-light.svg" width="45%" alt="BD Pulse"></picture></a>
