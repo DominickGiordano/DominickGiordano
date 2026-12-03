@@ -24,7 +24,7 @@ flowchart LR
 
 **Lumist Labs**
 
-[lumistlabs.ai](https://lumistlabs.ai) · [Developers](https://lumistlabs.ai/developers/) · [Blog](https://lumistlabs.ai/blog/) · [LinkedIn](https://www.linkedin.com/company/lumistlabs)
+[lumistlabs.ai](https://lumistlabs.ai) · [Developers](https://lumistlabs.ai/developers/) · [Blog](https://lumistlabs.ai/blog/) · [LinkedIn](https://www.linkedin.com/company/lumistlabs) · [X](https://x.com/LumistLabs)
 
 **Areté Intelligence** is our white label for our main client and working partner, Areté Partners.
 
