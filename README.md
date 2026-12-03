@@ -24,10 +24,9 @@ Before Lumist: cloud adoption and platform modernization at Duke Energy, fintech
       <br><sub><b>GitHub orgs</b> · Lumist Labs + Areté Intelligence</sub>
     </td>
     <td align="center">
-      <a href="https://dominickgiordano.com"><img src="assets/icons/dg.svg" width="36" alt="dominickgiordano.com"></a>
       <a href="https://www.linkedin.com/in/dominick-giordano/"><img src="assets/icons/linkedin.svg" width="36" alt="Dominick Giordano on LinkedIn"></a>
       <a href="https://github.com/domgiordano"><img src="assets/icons/github.svg" width="36" alt="domgiordano on GitHub"></a>
-      <br><sub><b>Me</b> · site, LinkedIn + personal GitHub</sub>
+      <br><sub><b>Me</b> · LinkedIn + personal GitHub</sub>
     </td>
   </tr>
 </table>
