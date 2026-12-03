@@ -10,8 +10,8 @@ from xml.sax.saxutils import escape
 from theme import MONO, SANS, THEMES
 
 ROOT = Path(__file__).resolve().parent.parent
-W, H = 1200, 236
-SIZE, PITCH = 76, 112
+W, H = 960, 276
+SIZE, PITCH = 92, 128
 INK = None  # brand colour is black: draw it in the theme's ink so it shows on dark
 
 ROWS = [
@@ -30,7 +30,7 @@ def glyph(slug, colour):
         return (f'<text x="{SIZE / 2}" y="{SIZE / 2 + 4}" text-anchor="middle" font-family="{SANS}" font-size="24" '
                 f'font-weight="800" fill="{colour}">{slug}</text>')
     d = re.search(r'<path d="([^"]+)"', path.read_text()).group(1)
-    return f'<g transform="translate({SIZE / 2 - 17} {SIZE / 2 - 24}) scale({34 / 24})" fill="{colour}"><path d="{d}"/></g>'
+    return f'<g transform="translate({SIZE / 2 - 20} {SIZE / 2 - 29}) scale({40 / 24})" fill="{colour}"><path d="{d}"/></g>'
 
 
 def tile(i, name, slug, colour, t):
@@ -40,7 +40,7 @@ def tile(i, name, slug, colour, t):
         f'<rect width="{SIZE}" height="{SIZE}" rx="16" fill="{t["tile"]}" stroke="{t["line"]}"/>'
         f'<rect width="{SIZE}" height="3" y="{SIZE - 3}" rx="1.5" fill="{colour}" opacity="0.8"/>'
         f"{glyph(slug, colour)}"
-        f'<text x="{SIZE / 2}" y="{SIZE - 12}" text-anchor="middle" font-family="{MONO}" font-size="9.5" letter-spacing="0.5" fill="{t["muted"]}">{escape(name)}</text>'
+        f'<text x="{SIZE / 2}" y="{SIZE - 12}" text-anchor="middle" font-family="{MONO}" font-size="11.5" letter-spacing="0.5" fill="{t["muted"]}">{escape(name)}</text>'
         f"</g>"
     )
 
@@ -73,10 +73,10 @@ def render(t):
   <g clip-path="url(#card)">
     <rect width="{W}" height="{H}" fill="{t["bg"]}"/>
     <rect width="{W}" height="{H}" fill="url(#light)"/>
-    <text x="{W / 2}" y="30" text-anchor="middle" font-family="{MONO}" font-size="12" letter-spacing="3" fill="{t["accent"]}">BUILDING WITH</text>
+    <text x="{W / 2}" y="32" text-anchor="middle" font-family="{MONO}" font-size="14" letter-spacing="3" fill="{t["accent"]}">BUILDING WITH</text>
     <g mask="url(#fade)">
-      {row(ROWS[0], 46, False, t)}
-      {row(ROWS[1], 140, True, t)}
+      {row(ROWS[0], 52, False, t)}
+      {row(ROWS[1], 162, True, t)}
     </g>
   </g>
 </svg>
@@ -84,4 +84,4 @@ def render(t):
 
 
 for name, t in THEMES.items():
-    (ROOT / "assets" / f"stack-lumist-{name}.svg").write_text(render(t))
+    (ROOT / "assets" / f"stack-lumist-{name}-v2.svg").write_text(render(t))

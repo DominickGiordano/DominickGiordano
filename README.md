@@ -35,48 +35,45 @@ Before Lumist: cloud adoption and platform modernization at Duke Energy, fintech
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/phases-lumist-dark.svg">
-  <img alt="How Lumist works: Discover with Vector, Empower with LumiLearn, Build with LumiOS" src="assets/phases-lumist-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/phases-lumist-dark-v2.svg">
+  <img alt="How Lumist works: Discover with Vector, Empower with LumiLearn, Build with LumiOS" src="assets/phases-lumist-light-v2.svg" width="100%">
 </picture>
 
-<h3>What we build</h3>
+<h2>What we build</h2>
 
-<table>
-  <tr>
-    <td align="center" width="33%"><a href="https://os.lumistlabs.ai"><img src="assets/apps/lumios.png" width="64"></a><br><b>LumiOS</b><br><sub>Multi-tenant AI agent and workflow platform</sub></td>
-    <td align="center" width="33%"><a href="https://bd.lumistlabs.ai"><img src="assets/apps/bd-pulse.png" width="64"></a><br><b>BD Pulse</b><br><sub>AI CRM where forwarding an email is the whole workflow</sub></td>
-    <td align="center" width="33%"><a href="https://lumistlabs.ai/products/vector/"><img src="assets/apps/vector.png" width="64"></a><br><b>Vector</b><br><sub>AI readiness diagnostic</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://lumistlabs.ai/products/lumilearn/"><img src="assets/apps/lumilearn.png" width="64"></a><br><b>LumiLearn</b><br><sub>The skills and habits that make AI stick</sub></td>
-    <td align="center"><a href="https://beacon.lumistlabs.ai"><img src="assets/apps/beacon.png" width="64"></a><br><b>Beacon</b><br><sub>Every app's bugs and asks in one hub, auto-triaged by Claude</sub></td>
-    <td align="center"><a href="https://command.lumistlabs.ai"><img src="assets/apps/command.png" width="64"></a><br><b>Command Center</b><br><sub>Fleet health and deploys across every app</sub></td>
-  </tr>
-</table>
+<a href="https://os.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/lumios-dark.svg"><img src="assets/tiles/lumios-light.svg" width="49%" alt="LumiOS"></picture></a>
+<a href="https://bd.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/bd-pulse-dark.svg"><img src="assets/tiles/bd-pulse-light.svg" width="49%" alt="BD Pulse"></picture></a>
+<br>
+<a href="https://lumistlabs.ai/products/vector/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/vector-dark.svg"><img src="assets/tiles/vector-light.svg" width="49%" alt="Vector"></picture></a>
+<a href="https://lumistlabs.ai/products/lumilearn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/lumilearn-dark.svg"><img src="assets/tiles/lumilearn-light.svg" width="49%" alt="LumiLearn"></picture></a>
+<br>
+<a href="https://beacon.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/beacon-dark.svg"><img src="assets/tiles/beacon-light.svg" width="49%" alt="Beacon"></picture></a>
+<a href="https://command.lumistlabs.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tiles/command-dark.svg"><img src="assets/tiles/command-light.svg" width="49%" alt="Command Center"></picture></a>
+<br>
 
 <sub>Plus the platform under them: Terraform-managed cloud infrastructure, CI/CD and self-hosted runners, an LLM + MCP gateway, and Slack bots.</sub>
 
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-lumist-dark.svg">
-  <img alt="Building with TypeScript, Python, Elixir, Go, Java, SQL, Phoenix, FastAPI, Next.js, React, Claude, MCP, AWS, Azure, Google Cloud, Cloudflare, Terraform and Docker" src="assets/stack-lumist-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-lumist-dark-v2.svg">
+  <img alt="Building with TypeScript, Python, Elixir, Go, Java, SQL, Phoenix, FastAPI, Next.js, React, Claude, MCP, AWS, Azure, Google Cloud, Cloudflare, Terraform and Docker" src="assets/stack-lumist-light-v2.svg" width="100%">
 </picture>
 
 <br><br>
 
 <a href="https://www.linkedin.com/in/dominick-giordano/details/certifications/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/certs-lumist-dark-v2.svg">
-  <img alt="Certified: HashiCorp Terraform Associate (003), AWS Certified Cloud Practitioner" src="assets/certs-lumist-light-v2.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/certs-lumist-dark-v3.svg">
+  <img alt="Certified: HashiCorp Terraform Associate (003), AWS Certified Cloud Practitioner" src="assets/certs-lumist-light-v3.svg" width="100%">
 </picture>
 </a>
 
 <br><br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DominickGiordano/DominickGiordano/cards/skyline-dark.svg?v=4">
-  <img alt="The last year of contributions as an isometric skyline" src="https://raw.githubusercontent.com/DominickGiordano/DominickGiordano/cards/skyline-light.svg?v=4" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DominickGiordano/DominickGiordano/cards/skyline-dark.svg?v=5">
+  <img alt="The last year of contributions as an isometric skyline" src="https://raw.githubusercontent.com/DominickGiordano/DominickGiordano/cards/skyline-light.svg?v=5" width="100%">
 </picture>
 
 </div>

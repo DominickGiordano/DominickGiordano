@@ -8,8 +8,8 @@ from pathlib import Path
 from theme import MONO, SANS, THEMES
 
 ROOT = Path(__file__).resolve().parent.parent
-W, H = 1200, 330
-CARD_W, CARD_H, GAP = 320, 210, 70
+W, H = 1200, 360
+CARD_W, CARD_H, GAP = 330, 236, 60
 X0 = (W - 3 * CARD_W - 2 * GAP) / 2
 Y0 = 80
 CYCLE = 9.0
@@ -33,7 +33,7 @@ def card(i, num, name, lines, product, slug, t):
     on = lambda k: a + 0.04 <= k <= b - 0.04
     glow = ";".join("1" if on(k) else "0" for k in keys)
     kt = ";".join(f"{k:.3f}" for k in keys)
-    body = "".join(f'<tspan x="{x + 28}" dy="{0 if j == 0 else 22}">{line}</tspan>' for j, line in enumerate(lines))
+    body = "".join(f'<tspan x="{x + 28}" dy="{0 if j == 0 else 26}">{line}</tspan>' for j, line in enumerate(lines))
     return f"""<g>
       <rect x="{x - 6}" y="{Y0 - 6}" width="{CARD_W + 12}" height="{CARD_H + 12}" rx="24" fill="{t["glow"]}" opacity="0">
         <animate attributeName="opacity" values="{glow.replace("1", "0.45")}" keyTimes="{kt}" dur="{CYCLE}s" repeatCount="indefinite"/>
@@ -42,12 +42,12 @@ def card(i, num, name, lines, product, slug, t):
       <rect x="{x}" y="{Y0}" width="{CARD_W}" height="{CARD_H}" rx="20" fill="none" stroke="{t["accent"]}" stroke-width="2" opacity="0">
         <animate attributeName="opacity" values="{glow}" keyTimes="{kt}" dur="{CYCLE}s" repeatCount="indefinite"/>
       </rect>
-      <text x="{x + 28}" y="{Y0 + 40}" font-family="{MONO}" font-size="12" letter-spacing="3" fill="{t["accent"]}">PHASE {num}</text>
-      <text x="{x + 26}" y="{Y0 + 84}" font-family="{SANS}" font-size="38" font-weight="800" letter-spacing="-1" fill="{t["ink"]}">{name}</text>
-      <text y="{Y0 + 116}" font-family="{SANS}" font-size="16" fill="{t["muted"]}">{body}</text>
-      <line x1="{x + 28}" y1="{Y0 + 152}" x2="{x + CARD_W - 28}" y2="{Y0 + 152}" stroke="{t["line"]}"/>
-      <image href="{icon(slug)}" x="{x + 28}" y="{Y0 + 164}" width="28" height="28" clip-path="inset(0 round 7px)"/>
-      <text x="{x + 66}" y="{Y0 + 184}" font-family="{MONO}" font-size="13" letter-spacing="1" fill="{t["ink"]}">{product}</text>
+      <text x="{x + 28}" y="{Y0 + 40}" font-family="{MONO}" font-size="15" letter-spacing="3" fill="{t["accent"]}">PHASE {num}</text>
+      <text x="{x + 26}" y="{Y0 + 90}" font-family="{SANS}" font-size="46" font-weight="800" letter-spacing="-1" fill="{t["ink"]}">{name}</text>
+      <text y="{Y0 + 126}" font-family="{SANS}" font-size="20" fill="{t["muted"]}">{body}</text>
+      <line x1="{x + 28}" y1="{Y0 + 172}" x2="{x + CARD_W - 28}" y2="{Y0 + 172}" stroke="{t["line"]}"/>
+      <image href="{icon(slug)}" x="{x + 28}" y="{Y0 + 186}" width="34" height="34" clip-path="inset(0 round 8px)"/>
+      <text x="{x + 74}" y="{Y0 + 209}" font-family="{MONO}" font-size="16" letter-spacing="1" fill="{t["ink"]}">{product}</text>
     </g>"""
 
 
@@ -79,7 +79,7 @@ def render(t):
   <g clip-path="url(#card)">
     <rect width="{W}" height="{H}" fill="{t["bg"]}"/>
     <rect width="{W}" height="{H}" fill="url(#light)"/>
-    <text x="{W / 2}" y="44" text-anchor="middle" font-family="{MONO}" font-size="12" letter-spacing="3" fill="{t["accent"]}">HOW LUMIST WORKS</text>
+    <text x="{W / 2}" y="46" text-anchor="middle" font-family="{MONO}" font-size="15" letter-spacing="3" fill="{t["accent"]}">HOW LUMIST WORKS</text>
     {links}
     {cards}
   </g>
@@ -88,4 +88,4 @@ def render(t):
 
 
 for name, t in THEMES.items():
-    (ROOT / "assets" / f"phases-lumist-{name}.svg").write_text(render(t))
+    (ROOT / "assets" / f"phases-lumist-{name}-v2.svg").write_text(render(t))
