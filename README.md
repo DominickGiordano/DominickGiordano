@@ -36,10 +36,8 @@ flowchart LR
 | [BD Pulse](https://bd.lumistlabs.ai) | AI CRM where forwarding an email is the whole workflow. Claude logs the meeting, firm and touch, scores it, and keeps coverage and pipeline current. One instance per client. |
 | [Vector](https://lumistlabs.ai/products/vector/) | AI readiness diagnostic: where AI can create value and what it takes to get there. |
 | [LumiLearn](https://lumistlabs.ai/products/lumilearn/) | Builds the skills and habits that make AI capability stick. |
-| Beacon | One hub for bugs, feature requests and questions from every app. Claude auto-triages, tags and links duplicates; devs promote reports to GitHub issues. |
-| Orbit | Request intake and triage: submit, get a ticket, human-confirmed estimate, threaded ledger, close. |
-| Developer Portal | Fleet health and deploy status across every app. |
-| [ms-365-mcp-server](https://github.com/aretecp/ms-365-mcp-server) | MCP server for Microsoft 365 through the Graph API. |
+| [Beacon](https://beacon.lumistlabs.ai) | One hub for bugs, feature requests and questions from every app. Claude auto-triages, tags and links duplicates; devs promote reports to GitHub issues. |
+| [Command Center](https://command.lumistlabs.ai) | Developer portal: fleet health and deploy status across every app. |
 
 Plus the platform under them: Terraform-managed infra, shared GitHub Actions and self-hosted runners, an LLM + MCP gateway, and Slack bots.
 
