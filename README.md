@@ -5,7 +5,7 @@
 
 Senior Software Engineer at [Lumist Labs](https://lumistlabs.ai). I build the cloud platforms, data infrastructure, AI services and workflow automation our clients run on.
 
-Before Lumist I led cloud-adoption and platform-modernization work at Duke Energy and built fintech backends at Payzer. BS Computer Science, UNC Chapel Hill.
+Before Lumist I led cloud-adoption and platform-modernization work at Duke Energy and built fintech backends at Payzer. BS Computer Science, UNC Chapel Hill. Personal projects live at [@domgiordano](https://github.com/domgiordano).
 
 ### How Lumist works
 
