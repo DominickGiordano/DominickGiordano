@@ -5,7 +5,7 @@
   <img alt="Dom Giordano: the Lumist mark at the centre of a constellation of Lumist apps" src="assets/banner-light.svg" width="100%">
 </picture>
 
-Senior Software Engineer at [Lumist Labs](https://lumistlabs.ai). We build the cloud platforms, data infrastructure,<br>
+Senior Forward Deployed Engineer at [Lumist Labs](https://lumistlabs.ai). We build the cloud platforms, data infrastructure,<br>
 AI services and workflow automation our clients run on.<br>
 Before Lumist: cloud adoption and platform modernization at Duke Energy, fintech backends at Payzer. BS Computer Science, UNC Chapel Hill.<br>
 **Areté Intelligence** is our white label for our main client and working partner, Areté Partners.
